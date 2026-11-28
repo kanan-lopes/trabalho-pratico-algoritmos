@@ -8,13 +8,13 @@ from tempfile import TemporaryDirectory
 RAIZ = Path(__file__).resolve().parents[1]
 
 
-def executar_programa(programa, *argumentos):
+def executar_programa(programa, *argumentos, tempo_limite=10):
     return subprocess.run(
-        [sys.executable, programa, *argumentos],
+        [sys.executable, "-X", "utf8", programa, *argumentos],
         cwd=RAIZ,
         capture_output=True,
         encoding="utf-8",
-        timeout=10,
+        timeout=tempo_limite,
     )
 
 

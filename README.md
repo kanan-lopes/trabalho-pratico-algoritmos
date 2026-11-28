@@ -7,7 +7,6 @@ python3 satisfatibilidade.py instancias/satisfatibilidade/clausulas_longas_sat.t
 python3 tres_sat.py instancias/tres_sat/linha_zeros_sat.txt
 python3 clique.py instancias/clique/gulosa_subotima.txt
 python3 conjunto_independente.py instancias/conjunto_independente/caminho_cinco.txt
-python3 -m unittest discover -s testes -v
 ```
 
 ## Arquivos e formatos
@@ -19,6 +18,19 @@ python3 -m unittest discover -s testes -v
 Os arquivos são lidos em UTF-8. Para grafos, a primeira linha tem a quantidade de vértices, seguida pela matriz simétrica de `0` e `1` com diagonal zero. Os vértices são exibidos a partir de `1`, na ordem da matriz. Para fórmulas, a primeira linha tem a quantidade de variáveis. Cada linha seguinte contém uma posição por variável, com `1` para um literal positivo, `0` para um literal negado e `-1` para ausência. Em 3-SAT, cada cláusula admite até três literais.
 
 Uma linha só de zeros é uma cláusula com todas as variáveis negadas. Uma linha só de `-1` representa uma cláusula vazia. Com zero variáveis, uma linha em branco após o cabeçalho representa uma cláusula vazia de zero colunas. Uma fórmula sem cláusulas é satisfatível, com valor padrão `0` para as variáveis livres. Erros de entrada saem em `stderr` com código `2`. O tempo é medido com `perf_counter()` da leitura até o cálculo e a validação da resposta, em segundos.
+
+## Testes
+
+A validação cruzada executa 100 fórmulas SAT, 100 fórmulas 3-SAT e 100 grafos simples de até sete vértices, com as sementes `2301`, `2302` e `2303`, respectivamente. As fórmulas cobrem cláusulas vazias e de vários tamanhos, até seis literais no SAT. Tabelas-verdade conferem SAT/UNSAT e as atribuições retornadas. Para Conjunto Independente, a enumeração de subconjuntos confere o tamanho ótimo e a matriz original confirma a ausência de arestas.
+
+Os casos usam arquivos temporários. Os subprocessos de teste usam o modo UTF-8 (`-X utf8`), com limite de 60 segundos por caso na validação cruzada.
+
+Na raiz, execute a suíte completa com o primeiro comando ou apenas a validação cruzada com o segundo.
+
+```sh
+python3 -m unittest discover -s testes -v
+python3 -m unittest -v testes.teste_validacao_cruzada
+```
 
 ## Algoritmos e decisões
 
