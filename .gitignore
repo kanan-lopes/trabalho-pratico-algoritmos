@@ -1,0 +1,10 @@
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+
+# Ambiente virtual
+.venv/
+venv/
+
+# Arquivos locais de ferramentas
+.deepEval/

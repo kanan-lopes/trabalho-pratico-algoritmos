@@ -1,0 +1,121 @@
+﻿problema;instancia;repeticao;tempo_ms
+SAT;clausulas_longas_sat.txt;1;14,228600
+SAT;clausulas_longas_sat.txt;2;18,256900
+SAT;clausulas_longas_sat.txt;3;13,653500
+SAT;clausulas_longas_sat.txt;4;13,624800
+SAT;clausulas_longas_sat.txt;5;14,048300
+SAT;clausulas_longas_sat.txt;6;13,727600
+SAT;clausulas_longas_sat.txt;7;14,018700
+SAT;clausulas_longas_sat.txt;8;14,780700
+SAT;clausulas_longas_sat.txt;9;14,412400
+SAT;clausulas_longas_sat.txt;10;13,277500
+SAT;clausula_longa_unsat.txt;1;1,136600
+SAT;clausula_longa_unsat.txt;2;1,285400
+SAT;clausula_longa_unsat.txt;3;2,613600
+SAT;clausula_longa_unsat.txt;4;0,986900
+SAT;clausula_longa_unsat.txt;5;1,144400
+SAT;clausula_longa_unsat.txt;6;0,947700
+SAT;clausula_longa_unsat.txt;7;1,089300
+SAT;clausula_longa_unsat.txt;8;0,948100
+SAT;clausula_longa_unsat.txt;9;1,023600
+SAT;clausula_longa_unsat.txt;10;1,040300
+SAT;sem_clausulas.txt;1;0,818800
+SAT;sem_clausulas.txt;2;0,775600
+SAT;sem_clausulas.txt;3;0,812400
+SAT;sem_clausulas.txt;4;1,283700
+SAT;sem_clausulas.txt;5;0,920500
+SAT;sem_clausulas.txt;6;0,769100
+SAT;sem_clausulas.txt;7;0,867800
+SAT;sem_clausulas.txt;8;0,819900
+SAT;sem_clausulas.txt;9;0,790000
+SAT;sem_clausulas.txt;10;1,176600
+3-SAT;linha_zeros_sat.txt;1;0,891200
+3-SAT;linha_zeros_sat.txt;2;0,975900
+3-SAT;linha_zeros_sat.txt;3;2,383600
+3-SAT;linha_zeros_sat.txt;4;1,993600
+3-SAT;linha_zeros_sat.txt;5;0,833000
+3-SAT;linha_zeros_sat.txt;6;0,771000
+3-SAT;linha_zeros_sat.txt;7;0,862800
+3-SAT;linha_zeros_sat.txt;8;0,873100
+3-SAT;linha_zeros_sat.txt;9;1,143600
+3-SAT;linha_zeros_sat.txt;10;0,820800
+3-SAT;exemplo_enunciado_unsat.txt;1;1,603900
+3-SAT;exemplo_enunciado_unsat.txt;2;1,598200
+3-SAT;exemplo_enunciado_unsat.txt;3;1,621700
+3-SAT;exemplo_enunciado_unsat.txt;4;1,291200
+3-SAT;exemplo_enunciado_unsat.txt;5;1,439000
+3-SAT;exemplo_enunciado_unsat.txt;6;1,472200
+3-SAT;exemplo_enunciado_unsat.txt;7;1,478800
+3-SAT;exemplo_enunciado_unsat.txt;8;1,440500
+3-SAT;exemplo_enunciado_unsat.txt;9;1,599100
+3-SAT;exemplo_enunciado_unsat.txt;10;2,314900
+3-SAT;clausula_vazia_unsat.txt;1;0,843400
+3-SAT;clausula_vazia_unsat.txt;2;1,180400
+3-SAT;clausula_vazia_unsat.txt;3;0,833100
+3-SAT;clausula_vazia_unsat.txt;4;1,009900
+3-SAT;clausula_vazia_unsat.txt;5;0,820500
+3-SAT;clausula_vazia_unsat.txt;6;0,834300
+3-SAT;clausula_vazia_unsat.txt;7;0,848600
+3-SAT;clausula_vazia_unsat.txt;8;0,865700
+3-SAT;clausula_vazia_unsat.txt;9;0,945100
+3-SAT;clausula_vazia_unsat.txt;10;0,940900
+Clique;gulosa_subotima.txt;1;1,100100
+Clique;gulosa_subotima.txt;2;1,189500
+Clique;gulosa_subotima.txt;3;0,982700
+Clique;gulosa_subotima.txt;4;1,095700
+Clique;gulosa_subotima.txt;5;0,867800
+Clique;gulosa_subotima.txt;6;1,076700
+Clique;gulosa_subotima.txt;7;0,954700
+Clique;gulosa_subotima.txt;8;0,928000
+Clique;gulosa_subotima.txt;9;1,269200
+Clique;gulosa_subotima.txt;10;0,927800
+Clique;exemplo_enunciado.txt;1;1,294700
+Clique;exemplo_enunciado.txt;2;1,338300
+Clique;exemplo_enunciado.txt;3;1,233300
+Clique;exemplo_enunciado.txt;4;0,893800
+Clique;exemplo_enunciado.txt;5;1,244400
+Clique;exemplo_enunciado.txt;6;1,434800
+Clique;exemplo_enunciado.txt;7;1,181100
+Clique;exemplo_enunciado.txt;8;0,948900
+Clique;exemplo_enunciado.txt;9;0,988600
+Clique;exemplo_enunciado.txt;10;0,971800
+Clique;sem_vertices.txt;1;0,944500
+Clique;sem_vertices.txt;2;0,878200
+Clique;sem_vertices.txt;3;0,837200
+Clique;sem_vertices.txt;4;0,877100
+Clique;sem_vertices.txt;5;0,824900
+Clique;sem_vertices.txt;6;0,885900
+Clique;sem_vertices.txt;7;0,860900
+Clique;sem_vertices.txt;8;0,795400
+Clique;sem_vertices.txt;9;0,803700
+Clique;sem_vertices.txt;10;0,892000
+Conjunto Independente;caminho_cinco.txt;1;0,882200
+Conjunto Independente;caminho_cinco.txt;2;0,881900
+Conjunto Independente;caminho_cinco.txt;3;0,852100
+Conjunto Independente;caminho_cinco.txt;4;0,937300
+Conjunto Independente;caminho_cinco.txt;5;0,959600
+Conjunto Independente;caminho_cinco.txt;6;0,897900
+Conjunto Independente;caminho_cinco.txt;7;0,926900
+Conjunto Independente;caminho_cinco.txt;8;0,908000
+Conjunto Independente;caminho_cinco.txt;9;0,902800
+Conjunto Independente;caminho_cinco.txt;10;0,878400
+Conjunto Independente;grafo_completo.txt;1;0,832400
+Conjunto Independente;grafo_completo.txt;2;2,090000
+Conjunto Independente;grafo_completo.txt;3;0,956300
+Conjunto Independente;grafo_completo.txt;4;1,081400
+Conjunto Independente;grafo_completo.txt;5;0,950700
+Conjunto Independente;grafo_completo.txt;6;0,872000
+Conjunto Independente;grafo_completo.txt;7;0,943200
+Conjunto Independente;grafo_completo.txt;8;0,831800
+Conjunto Independente;grafo_completo.txt;9;0,773400
+Conjunto Independente;grafo_completo.txt;10;0,757800
+Conjunto Independente;sem_arestas.txt;1;0,884900
+Conjunto Independente;sem_arestas.txt;2;0,822500
+Conjunto Independente;sem_arestas.txt;3;0,771800
+Conjunto Independente;sem_arestas.txt;4;1,093100
+Conjunto Independente;sem_arestas.txt;5;0,794600
+Conjunto Independente;sem_arestas.txt;6;0,862700
+Conjunto Independente;sem_arestas.txt;7;0,760600
+Conjunto Independente;sem_arestas.txt;8;0,967400
+Conjunto Independente;sem_arestas.txt;9;0,830300
+Conjunto Independente;sem_arestas.txt;10;0,956200

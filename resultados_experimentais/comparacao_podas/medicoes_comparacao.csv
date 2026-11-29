@@ -1,0 +1,171 @@
+﻿problema;instancia;modo;repeticao;tempo_ms
+Clique;clique/n08_d30.txt;com_poda;1;0,093600
+Clique;clique/n08_d30.txt;com_poda;2;0,084400
+Clique;clique/n08_d30.txt;com_poda;3;0,102200
+Clique;clique/n08_d30.txt;com_poda;4;0,086300
+Clique;clique/n08_d30.txt;com_poda;5;0,102200
+Clique;clique/n08_d30.txt;sem_poda;1;0,155700
+Clique;clique/n08_d30.txt;sem_poda;2;0,259000
+Clique;clique/n08_d30.txt;sem_poda;3;0,129500
+Clique;clique/n08_d30.txt;sem_poda;4;0,133600
+Clique;clique/n08_d30.txt;sem_poda;5;0,136600
+Clique;clique/n08_d70.txt;sem_poda;1;0,231500
+Clique;clique/n08_d70.txt;sem_poda;2;0,240200
+Clique;clique/n08_d70.txt;sem_poda;3;0,230300
+Clique;clique/n08_d70.txt;sem_poda;4;0,224000
+Clique;clique/n08_d70.txt;sem_poda;5;0,339600
+Clique;clique/n08_d70.txt;com_poda;1;0,108800
+Clique;clique/n08_d70.txt;com_poda;2;0,110300
+Clique;clique/n08_d70.txt;com_poda;3;0,108400
+Clique;clique/n08_d70.txt;com_poda;4;0,109600
+Clique;clique/n08_d70.txt;com_poda;5;0,100000
+Clique;clique/n12_d30.txt;com_poda;1;0,161300
+Clique;clique/n12_d30.txt;com_poda;2;0,162100
+Clique;clique/n12_d30.txt;com_poda;3;0,161600
+Clique;clique/n12_d30.txt;com_poda;4;0,160400
+Clique;clique/n12_d30.txt;com_poda;5;0,152300
+Clique;clique/n12_d30.txt;sem_poda;1;0,339100
+Clique;clique/n12_d30.txt;sem_poda;2;0,370100
+Clique;clique/n12_d30.txt;sem_poda;3;0,334500
+Clique;clique/n12_d30.txt;sem_poda;4;0,342100
+Clique;clique/n12_d30.txt;sem_poda;5;0,336100
+Clique;clique/n12_d70.txt;sem_poda;1;1,098000
+Clique;clique/n12_d70.txt;sem_poda;2;1,069200
+Clique;clique/n12_d70.txt;sem_poda;3;1,058700
+Clique;clique/n12_d70.txt;sem_poda;4;1,074200
+Clique;clique/n12_d70.txt;sem_poda;5;1,005600
+Clique;clique/n12_d70.txt;com_poda;1;0,292200
+Clique;clique/n12_d70.txt;com_poda;2;0,334400
+Clique;clique/n12_d70.txt;com_poda;3;0,334400
+Clique;clique/n12_d70.txt;com_poda;4;0,317800
+Clique;clique/n12_d70.txt;com_poda;5;0,307800
+Conjunto Independente;conjunto_independente/n08_d30.txt;com_poda;1;0,132400
+Conjunto Independente;conjunto_independente/n08_d30.txt;com_poda;2;0,127000
+Conjunto Independente;conjunto_independente/n08_d30.txt;com_poda;3;0,135100
+Conjunto Independente;conjunto_independente/n08_d30.txt;com_poda;4;0,124000
+Conjunto Independente;conjunto_independente/n08_d30.txt;com_poda;5;0,131100
+Conjunto Independente;conjunto_independente/n08_d30.txt;sem_poda;1;0,218400
+Conjunto Independente;conjunto_independente/n08_d30.txt;sem_poda;2;0,215700
+Conjunto Independente;conjunto_independente/n08_d30.txt;sem_poda;3;0,218800
+Conjunto Independente;conjunto_independente/n08_d30.txt;sem_poda;4;0,220700
+Conjunto Independente;conjunto_independente/n08_d30.txt;sem_poda;5;0,212900
+Conjunto Independente;conjunto_independente/n08_d70.txt;sem_poda;1;0,129200
+Conjunto Independente;conjunto_independente/n08_d70.txt;sem_poda;2;0,130800
+Conjunto Independente;conjunto_independente/n08_d70.txt;sem_poda;3;0,145100
+Conjunto Independente;conjunto_independente/n08_d70.txt;sem_poda;4;0,130300
+Conjunto Independente;conjunto_independente/n08_d70.txt;sem_poda;5;0,137900
+Conjunto Independente;conjunto_independente/n08_d70.txt;com_poda;1;0,093400
+Conjunto Independente;conjunto_independente/n08_d70.txt;com_poda;2;0,094300
+Conjunto Independente;conjunto_independente/n08_d70.txt;com_poda;3;0,093800
+Conjunto Independente;conjunto_independente/n08_d70.txt;com_poda;4;0,092800
+Conjunto Independente;conjunto_independente/n08_d70.txt;com_poda;5;0,093800
+Conjunto Independente;conjunto_independente/n12_d30.txt;com_poda;1;0,182900
+Conjunto Independente;conjunto_independente/n12_d30.txt;com_poda;2;0,169800
+Conjunto Independente;conjunto_independente/n12_d30.txt;com_poda;3;0,192000
+Conjunto Independente;conjunto_independente/n12_d30.txt;com_poda;4;0,171100
+Conjunto Independente;conjunto_independente/n12_d30.txt;com_poda;5;0,185500
+Conjunto Independente;conjunto_independente/n12_d30.txt;sem_poda;1;1,371100
+Conjunto Independente;conjunto_independente/n12_d30.txt;sem_poda;2;1,278300
+Conjunto Independente;conjunto_independente/n12_d30.txt;sem_poda;3;1,313300
+Conjunto Independente;conjunto_independente/n12_d30.txt;sem_poda;4;1,327800
+Conjunto Independente;conjunto_independente/n12_d30.txt;sem_poda;5;1,334900
+Conjunto Independente;conjunto_independente/n12_d70.txt;sem_poda;1;0,383800
+Conjunto Independente;conjunto_independente/n12_d70.txt;sem_poda;2;0,555700
+Conjunto Independente;conjunto_independente/n12_d70.txt;sem_poda;3;0,384400
+Conjunto Independente;conjunto_independente/n12_d70.txt;sem_poda;4;0,437800
+Conjunto Independente;conjunto_independente/n12_d70.txt;sem_poda;5;0,383400
+Conjunto Independente;conjunto_independente/n12_d70.txt;com_poda;1;0,202300
+Conjunto Independente;conjunto_independente/n12_d70.txt;com_poda;2;0,211900
+Conjunto Independente;conjunto_independente/n12_d70.txt;com_poda;3;0,196400
+Conjunto Independente;conjunto_independente/n12_d70.txt;com_poda;4;0,205500
+Conjunto Independente;conjunto_independente/n12_d70.txt;com_poda;5;0,205100
+3-SAT;tres_sat/n04_c04.txt;com_poda;1;0,749300
+3-SAT;tres_sat/n04_c04.txt;com_poda;2;0,753100
+3-SAT;tres_sat/n04_c04.txt;com_poda;3;0,755700
+3-SAT;tres_sat/n04_c04.txt;com_poda;4;0,754900
+3-SAT;tres_sat/n04_c04.txt;com_poda;5;0,709700
+3-SAT;tres_sat/n04_c04.txt;sem_poda;1;0,975600
+3-SAT;tres_sat/n04_c04.txt;sem_poda;2;0,967400
+3-SAT;tres_sat/n04_c04.txt;sem_poda;3;0,878900
+3-SAT;tres_sat/n04_c04.txt;sem_poda;4;0,916000
+3-SAT;tres_sat/n04_c04.txt;sem_poda;5;0,903000
+3-SAT;tres_sat/n05_c06.txt;sem_poda;1;13,274800
+3-SAT;tres_sat/n05_c06.txt;sem_poda;2;18,333700
+3-SAT;tres_sat/n05_c06.txt;sem_poda;3;12,524900
+3-SAT;tres_sat/n05_c06.txt;sem_poda;4;12,912300
+3-SAT;tres_sat/n05_c06.txt;sem_poda;5;12,166900
+3-SAT;tres_sat/n05_c06.txt;com_poda;1;5,932200
+3-SAT;tres_sat/n05_c06.txt;com_poda;2;5,930600
+3-SAT;tres_sat/n05_c06.txt;com_poda;3;5,864400
+3-SAT;tres_sat/n05_c06.txt;com_poda;4;5,832300
+3-SAT;tres_sat/n05_c06.txt;com_poda;5;5,688100
+SAT;satisfatibilidade/n04_c03_l04.txt;com_poda;1;12,268500
+SAT;satisfatibilidade/n04_c03_l04.txt;com_poda;2;10,367500
+SAT;satisfatibilidade/n04_c03_l04.txt;com_poda;3;12,481100
+SAT;satisfatibilidade/n04_c03_l04.txt;com_poda;4;11,671900
+SAT;satisfatibilidade/n04_c03_l04.txt;com_poda;5;12,618600
+SAT;satisfatibilidade/n04_c03_l04.txt;sem_poda;1;20,276500
+SAT;satisfatibilidade/n04_c03_l04.txt;sem_poda;2;18,722800
+SAT;satisfatibilidade/n04_c03_l04.txt;sem_poda;3;20,589100
+SAT;satisfatibilidade/n04_c03_l04.txt;sem_poda;4;17,498700
+SAT;satisfatibilidade/n04_c03_l04.txt;sem_poda;5;18,150900
+Clique;clique/n16_d30.txt;sem_poda;1;0,903800
+Clique;clique/n16_d30.txt;sem_poda;2;0,835200
+Clique;clique/n16_d30.txt;sem_poda;3;0,881900
+Clique;clique/n16_d30.txt;sem_poda;4;0,898700
+Clique;clique/n16_d30.txt;sem_poda;5;1,110500
+Clique;clique/n16_d30.txt;com_poda;1;0,608800
+Clique;clique/n16_d30.txt;com_poda;2;0,420400
+Clique;clique/n16_d30.txt;com_poda;3;0,408700
+Clique;clique/n16_d30.txt;com_poda;4;0,431800
+Clique;clique/n16_d30.txt;com_poda;5;0,436700
+Clique;clique/n16_d70.txt;com_poda;1;1,317100
+Clique;clique/n16_d70.txt;com_poda;2;1,262000
+Clique;clique/n16_d70.txt;com_poda;3;1,265700
+Clique;clique/n16_d70.txt;com_poda;4;1,329100
+Clique;clique/n16_d70.txt;com_poda;5;1,245800
+Clique;clique/n16_d70.txt;sem_poda;1;4,897000
+Clique;clique/n16_d70.txt;sem_poda;2;5,486100
+Clique;clique/n16_d70.txt;sem_poda;3;6,436500
+Clique;clique/n16_d70.txt;sem_poda;4;4,611500
+Clique;clique/n16_d70.txt;sem_poda;5;4,610300
+Conjunto Independente;conjunto_independente/n16_d30.txt;sem_poda;1;6,006000
+Conjunto Independente;conjunto_independente/n16_d30.txt;sem_poda;2;5,929700
+Conjunto Independente;conjunto_independente/n16_d30.txt;sem_poda;3;6,025400
+Conjunto Independente;conjunto_independente/n16_d30.txt;sem_poda;4;5,696600
+Conjunto Independente;conjunto_independente/n16_d30.txt;sem_poda;5;6,319600
+Conjunto Independente;conjunto_independente/n16_d30.txt;com_poda;1;0,943100
+Conjunto Independente;conjunto_independente/n16_d30.txt;com_poda;2;0,920700
+Conjunto Independente;conjunto_independente/n16_d30.txt;com_poda;3;1,004500
+Conjunto Independente;conjunto_independente/n16_d30.txt;com_poda;4;0,975900
+Conjunto Independente;conjunto_independente/n16_d30.txt;com_poda;5;0,919500
+Conjunto Independente;conjunto_independente/n16_d70.txt;com_poda;1;0,482000
+Conjunto Independente;conjunto_independente/n16_d70.txt;com_poda;2;0,485700
+Conjunto Independente;conjunto_independente/n16_d70.txt;com_poda;3;0,498700
+Conjunto Independente;conjunto_independente/n16_d70.txt;com_poda;4;0,556300
+Conjunto Independente;conjunto_independente/n16_d70.txt;com_poda;5;0,704300
+Conjunto Independente;conjunto_independente/n16_d70.txt;sem_poda;1;0,830700
+Conjunto Independente;conjunto_independente/n16_d70.txt;sem_poda;2;0,785000
+Conjunto Independente;conjunto_independente/n16_d70.txt;sem_poda;3;0,776500
+Conjunto Independente;conjunto_independente/n16_d70.txt;sem_poda;4;0,950600
+Conjunto Independente;conjunto_independente/n16_d70.txt;sem_poda;5;0,838200
+3-SAT;tres_sat/n06_c08.txt;sem_poda;1;201,862900
+3-SAT;tres_sat/n06_c08.txt;sem_poda;2;197,257000
+3-SAT;tres_sat/n06_c08.txt;sem_poda;3;195,755400
+3-SAT;tres_sat/n06_c08.txt;sem_poda;4;196,510700
+3-SAT;tres_sat/n06_c08.txt;sem_poda;5;194,190100
+3-SAT;tres_sat/n06_c08.txt;com_poda;1;63,112700
+3-SAT;tres_sat/n06_c08.txt;com_poda;2;65,054000
+3-SAT;tres_sat/n06_c08.txt;com_poda;3;61,520700
+3-SAT;tres_sat/n06_c08.txt;com_poda;4;63,199200
+3-SAT;tres_sat/n06_c08.txt;com_poda;5;69,564300
+SAT;satisfatibilidade/n05_c03_l05.txt;com_poda;1;440,417300
+SAT;satisfatibilidade/n05_c03_l05.txt;com_poda;2;468,283600
+SAT;satisfatibilidade/n05_c03_l05.txt;com_poda;3;457,896800
+SAT;satisfatibilidade/n05_c03_l05.txt;com_poda;4;453,198900
+SAT;satisfatibilidade/n05_c03_l05.txt;com_poda;5;441,557100
+SAT;satisfatibilidade/n05_c03_l05.txt;sem_poda;1;1196,597400
+SAT;satisfatibilidade/n05_c03_l05.txt;sem_poda;2;1224,565300
+SAT;satisfatibilidade/n05_c03_l05.txt;sem_poda;3;1186,751900
+SAT;satisfatibilidade/n05_c03_l05.txt;sem_poda;4;1186,495700
+SAT;satisfatibilidade/n05_c03_l05.txt;sem_poda;5;1188,242900

@@ -1,0 +1,13 @@
+﻿problema;instancia;variaveis;clausulas;literais;vertices;arestas;densidade;resultado;repeticoes;mediana_ms;minimo_ms;maximo_ms
+SAT;clausulas_longas_sat.txt;5;7;15;;;;Resultado: satisfatível (SAT);10;14,033500;13,277500;18,256900
+SAT;clausula_longa_unsat.txt;4;5;8;;;;Resultado: insatisfatível (UNSAT);10;1,064800;0,947700;2,613600
+SAT;sem_clausulas.txt;3;0;0;;;;Resultado: satisfatível (SAT);10;0,819350;0,769100;1,283700
+3-SAT;linha_zeros_sat.txt;3;3;5;;;;Resultado: satisfatível (SAT);10;0,882150;0,771000;2,383600
+3-SAT;exemplo_enunciado_unsat.txt;3;5;12;;;;Resultado: insatisfatível (UNSAT);10;1,538500;1,291200;2,314900
+3-SAT;clausula_vazia_unsat.txt;3;2;1;;;;Resultado: insatisfatível (UNSAT);10;0,857150;0,820500;1,180400
+Clique;gulosa_subotima.txt;;;;5;4;0,4000;Tamanho: 3;10;1,029700;0,867800;1,269200
+Clique;exemplo_enunciado.txt;;;;9;10;0,2778;Tamanho: 3;10;1,207200;0,893800;1,434800
+Clique;sem_vertices.txt;;;;0;0;;Tamanho: 0;10;0,869000;0,795400;0,944500
+Conjunto Independente;caminho_cinco.txt;;;;5;4;0,4000;Tamanho: 3;10;0,900350;0,852100;0,959600
+Conjunto Independente;grafo_completo.txt;;;;4;6;1,0000;Tamanho: 1;10;0,907600;0,757800;2,090000
+Conjunto Independente;sem_arestas.txt;;;;4;0;0,0000;Tamanho: 4;10;0,846500;0,760600;1,093100

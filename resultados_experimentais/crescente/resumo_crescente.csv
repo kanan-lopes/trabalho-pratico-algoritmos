@@ -1,0 +1,21 @@
+﻿problema;instancia;tipo;variaveis;clausulas;literais;vertices;arestas;densidade;vertices_grafo_clique;clausulas_apos_reducao;resultado;repeticoes_realizadas;mediana_ms;minimo_ms;maximo_ms;desvio_ms;nos_visitados;ramos_testados;podas_inconsistencia;podas_limite_superior;folhas_completas;melhorias;melhor_gulosa;melhor_final;status;observacao
+Clique;clique/n08_d30.txt;crescimento;;;;8;9;0,3214;8;;Tamanho: 3;10;0,940000;0,878600;1,253200;0,101376;12;22;1;10;1;1;2;3;OK;
+Conjunto Independente;conjunto_independente/n08_d30.txt;crescimento;;;;8;9;0,3214;8;;Tamanho: 4;10;1,200600;0,967600;2,216100;0,466334;20;38;6;13;1;1;3;4;OK;
+Clique;clique/n08_d70.txt;crescimento;;;;8;19;0,6786;8;;Tamanho: 4;10;1,019300;0,960500;1,421700;0,158024;15;30;4;12;0;0;4;4;OK;
+Conjunto Independente;conjunto_independente/n08_d70.txt;crescimento;;;;8;19;0,6786;8;;Tamanho: 3;10;1,018750;0,875100;1,573300;0,187536;13;24;3;9;1;1;2;3;OK;
+Clique;clique/n12_d30.txt;crescimento;;;;12;17;0,2576;12;;Tamanho: 3;10;1,010400;0,969900;1,624200;0,186773;17;34;4;14;0;0;3;3;OK;
+Conjunto Independente;conjunto_independente/n12_d30.txt;crescimento;;;;12;17;0,2576;12;;Tamanho: 6;10;1,064300;0,956100;1,341000;0,140766;19;38;4;16;0;0;6;6;OK;
+Clique;clique/n12_d70.txt;crescimento;;;;12;43;0,6515;12;;Tamanho: 6;10;1,240300;1,133300;1,301000;0,052769;39;74;14;22;2;2;4;6;OK;
+Conjunto Independente;conjunto_independente/n12_d70.txt;crescimento;;;;12;43;0,6515;12;;Tamanho: 4;10;1,009050;0,951800;1,094400;0,047911;26;50;9;16;1;1;3;4;OK;
+Clique;clique/n16_d30.txt;crescimento;;;;16;38;0,3167;16;;Tamanho: 4;10;1,277900;1,201400;1,460700;0,077302;52;102;24;27;1;1;3;4;OK;
+Conjunto Independente;conjunto_independente/n16_d30.txt;crescimento;;;;16;38;0,3167;16;;Tamanho: 7;10;1,685000;1,622900;2,093400;0,130206;96;188;29;64;2;2;4;7;OK;
+Clique;clique/n16_d70.txt;crescimento;;;;16;80;0,6667;16;;Tamanho: 6;10;2,249800;2,073600;2,703000;0,176061;140;280;53;88;0;0;6;6;OK;
+Conjunto Independente;conjunto_independente/n16_d70.txt;crescimento;;;;16;80;0,6667;16;;Tamanho: 3;10;1,423800;1,252800;2,501200;0,335389;61;120;28;32;1;1;2;3;OK;
+3-SAT;tres_sat/n04_c04.txt;crescimento;4;4;12;;;;12;4;SAT;10;1,529800;1,432600;2,267500;0,227520;118;236;46;73;0;0;4;4;OK;
+3-SAT;tres_sat/n05_c06.txt;crescimento;5;6;18;;;;18;6;SAT;10;6,717600;6,525900;7,020700;0,158816;716;1432;270;447;0;0;6;6;OK;
+3-SAT;tres_sat/n06_c08.txt;crescimento;6;8;24;;;;24;8;SAT;10;64,393650;61,259500;72,294400;3,230351;5834;11668;2249;3586;0;0;8;8;OK;
+SAT;satisfatibilidade/n04_c03_l04.txt;crescimento;4;3;12;;;;18;6;SAT;10;12,238550;11,656100;13,789300;0,742665;1405;2810;525;881;0;0;6;6;OK;
+SAT;satisfatibilidade/n05_c03_l05.txt;crescimento;5;3;15;;;;27;9;SAT;10;458,689450;433,108200;488,938200;16,928981;39718;79436;16480;23239;0;0;9;9;OK;
+SAT;satisfatibilidade/n06_c04_l06.txt;crescimento;6;4;24;;;;;;;0;;;;;;;;;;;;;TIMEOUT;"Execução excedeu 10 s; não é prova de incorreção"
+SAT;satisfatibilidade/controle_unsat.txt;controle;3;3;4;;;;4;3;UNSAT;10;0,828600;0,747500;1,562700;0,256860;3;6;0;4;0;0;2;2;OK;
+3-SAT;tres_sat/controle_unsat.txt;controle;3;3;4;;;;4;3;UNSAT;10;0,842700;0,724400;0,980200;0,079528;3;6;0;4;0;0;2;2;OK;
